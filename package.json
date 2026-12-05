@@ -1,0 +1,19 @@
+{
+  "name": "envhandoff",
+  "version": "0.1.0",
+  "description": "Review environment variable changes between Git revisions.",
+  "type": "module",
+  "bin": {
+    "envhandoff": "./bin/envhandoff.js"
+  },
+  "files": ["bin", "src"],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": "github:xbl1e/envhandoff",
+  "keywords": ["dotenv", "git", "pull-request", "cli"]
+}
